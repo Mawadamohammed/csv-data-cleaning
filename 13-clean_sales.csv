@@ -1,0 +1,9 @@
+order_id,customer_name,city,order_date,product,quantity,price,total
+1001,Ahmed Ali,Cairo,2026-01-05,Laptop Bag,2,350.0,700.0
+1002,Sara Hassan,Giza,2026-01-05,Mouse,1,120.5,120.5
+1003,Omar Khaled,Alexandria,2026-01-07,Keyboard,3,480.0,1440.0
+1004,Mona Samir,Cairo,2026-01-08,Monitor,1,2950.0,2950.0
+1008,Layla Mostafa,Alexandria,2026-01-12,Monitor,2,2950.0,5900.0
+1009,Unknown,Giza,2026-01-13,Mouse,4,120.5,482.0
+1010,Hana Ibrahim,Cairo,2026-01-13,Keyboard,2,480.0,960.0
+1012,Salma Fathy,Giza,2026-01-16,Monitor,1,2950.0,2950.0

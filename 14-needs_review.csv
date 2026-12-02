@@ -1,0 +1,5 @@
+order_id,customer_name,city,order_date,product,quantity,price
+1005,Youssef Adel,Giza,2026-01-09,Mouse,,120.5
+1006,Nour Tarek,Cairo,2026-01-10,Laptop Bag,-1.0,350.0
+1007,Ahmed Ali,Cairo,,Keyboard,1.0,480.0
+1011,Karim Nabil,Cairo,2026-01-15,Laptop Bag,1.0,
